@@ -55,7 +55,7 @@ window.CRM_MONTHLY_SEED_TRAD = {
 },
 {
 "month": "2024-11",
-"tickets": 121,
+"tickets": 120,
 "profit": 264000
 },
 {
@@ -115,28 +115,28 @@ window.CRM_MONTHLY_SEED_TRAD = {
 },
 {
 "month": "2025-11",
-"tickets": 178,
-"profit": 421000
+"tickets": 175,
+"profit": 357000
 },
 {
 "month": "2025-12",
-"tickets": 234,
-"profit": 478000
+"tickets": 231,
+"profit": 450000
 },
 {
 "month": "2026-01",
-"tickets": 200,
-"profit": 511000
+"tickets": 198,
+"profit": 503000
 },
 {
 "month": "2026-02",
-"tickets": 185,
-"profit": 481000
+"tickets": 183,
+"profit": 459000
 },
 {
 "month": "2026-03",
-"tickets": 195,
-"profit": 517000
+"tickets": 191,
+"profit": 460000
 },
 {
 "month": "2026-04",
@@ -145,23 +145,23 @@ window.CRM_MONTHLY_SEED_TRAD = {
 },
 {
 "month": "2026-05",
-"tickets": 213,
-"profit": 634000
+"tickets": 209,
+"profit": 611000
 },
 {
 "month": "2026-06",
-"tickets": 213,
-"profit": 688000
+"tickets": 212,
+"profit": 672000
 },
 {
 "month": "2026-07",
 "tickets": 161,
-"profit": 427000
+"profit": 423000
 },
 {
 "month": "2026-08",
 "tickets": 189,
-"profit": 438000
+"profit": 434000
 },
 {
 "month": "2026-09",
@@ -170,8 +170,18 @@ window.CRM_MONTHLY_SEED_TRAD = {
 },
 {
 "month": "2026-10",
-"tickets": 175,
-"profit": 369000
+"tickets": 163,
+"profit": 303000
+},
+{
+"month": "2026-11",
+"tickets": 203,
+"profit": 410000
+},
+{
+"month": "2026-12",
+"tickets": 120,
+"profit": 274000
 }
 ],
 "weeks": [],
@@ -2849,13 +2859,6 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "tickets": 2,
 "profit": 0,
 "main": "COCO"
-},
-{
-"name": "YT",
-"month": "2024-11",
-"tickets": 1,
-"profit": 0,
-"main": "ELAINE"
 },
 {
 "name": "ZBHL",
@@ -5618,8 +5621,8 @@ window.CRM_MONTHLY_SEED_TRAD = {
 {
 "name": "RICHTREND",
 "month": "2025-11",
-"tickets": 5,
-"profit": 84000,
+"tickets": 2,
+"profit": 19000,
 "main": "PAUL"
 },
 {
@@ -5919,8 +5922,8 @@ window.CRM_MONTHLY_SEED_TRAD = {
 {
 "name": "RICHTREND",
 "month": "2025-12",
-"tickets": 4,
-"profit": 32000,
+"tickets": 1,
+"profit": 0,
 "main": "PAUL"
 },
 {
@@ -6185,8 +6188,8 @@ window.CRM_MONTHLY_SEED_TRAD = {
 {
 "name": "RICHTREND",
 "month": "2026-01",
-"tickets": 5,
-"profit": 89000,
+"tickets": 3,
+"profit": 81000,
 "main": "PAUL"
 },
 {
@@ -6458,8 +6461,8 @@ window.CRM_MONTHLY_SEED_TRAD = {
 {
 "name": "RICHTREND",
 "month": "2026-02",
-"tickets": 3,
-"profit": 51000,
+"tickets": 1,
+"profit": 29000,
 "main": "PAUL"
 },
 {
@@ -6696,8 +6699,8 @@ window.CRM_MONTHLY_SEED_TRAD = {
 {
 "name": "RICHTREND",
 "month": "2026-03",
-"tickets": 6,
-"profit": 132000,
+"tickets": 2,
+"profit": 74000,
 "main": "PAUL"
 },
 {
@@ -7187,7 +7190,7 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "name": "JTL",
 "month": "2026-05",
 "tickets": 10,
-"profit": 20000,
+"profit": 21000,
 "main": "ELAINE"
 },
 {
@@ -7207,8 +7210,8 @@ window.CRM_MONTHLY_SEED_TRAD = {
 {
 "name": "RICHTREND",
 "month": "2026-05",
-"tickets": 12,
-"profit": 266000,
+"tickets": 8,
+"profit": 243000,
 "main": "PAUL"
 },
 {
@@ -7362,7 +7365,7 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "name": "ZR",
 "month": "2026-05",
 "tickets": 16,
-"profit": 24000,
+"profit": 25000,
 "main": "COCO"
 },
 {
@@ -7508,8 +7511,8 @@ window.CRM_MONTHLY_SEED_TRAD = {
 {
 "name": "RICHTREND",
 "month": "2026-06",
-"tickets": 5,
-"profit": 123000,
+"tickets": 4,
+"profit": 108000,
 "main": "PAUL"
 },
 {
@@ -7719,7 +7722,7 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "name": "TY",
 "month": "2026-06",
 "tickets": 3,
-"profit": 7000,
+"profit": 6000,
 "main": "PAUL"
 },
 {
@@ -7817,7 +7820,7 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "name": "CHT",
 "month": "2026-07",
 "tickets": 30,
-"profit": 139000,
+"profit": 138000,
 "main": "PAUL"
 },
 {
@@ -7859,7 +7862,7 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "name": "WYCJ",
 "month": "2026-07",
 "tickets": 28,
-"profit": 43000,
+"profit": 38000,
 "main": "COCO"
 },
 {
@@ -7929,7 +7932,7 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "name": "SD",
 "month": "2026-07",
 "tickets": 6,
-"profit": 16000,
+"profit": 19000,
 "main": "ELAINE"
 },
 {
@@ -8041,7 +8044,7 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "name": "CHT",
 "month": "2026-08",
 "tickets": 35,
-"profit": 120000,
+"profit": 113000,
 "main": "PAUL"
 },
 {
@@ -8104,7 +8107,7 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "name": "WYCJ",
 "month": "2026-08",
 "tickets": 22,
-"profit": 27000,
+"profit": 29000,
 "main": "COCO"
 },
 {
@@ -8489,7 +8492,7 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "name": "WHD",
 "month": "2026-09",
 "tickets": 19,
-"profit": 12000,
+"profit": 13000,
 "main": "PAUL"
 },
 {
@@ -8552,14 +8555,14 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "name": "FANMASTER",
 "month": "2026-10",
 "tickets": 3,
-"profit": 5000,
+"profit": 6000,
 "main": "ELAINE"
 },
 {
 "name": "JTL",
 "month": "2026-10",
-"tickets": 5,
-"profit": 12000,
+"tickets": 4,
+"profit": 10000,
 "main": "ELAINE"
 },
 {
@@ -8587,14 +8590,14 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "name": "CHT",
 "month": "2026-10",
 "tickets": 34,
-"profit": 123000,
+"profit": 90000,
 "main": "PAUL"
 },
 {
 "name": "LD",
 "month": "2026-10",
 "tickets": 5,
-"profit": 20000,
+"profit": 19000,
 "main": "ELAINE"
 },
 {
@@ -8614,8 +8617,8 @@ window.CRM_MONTHLY_SEED_TRAD = {
 {
 "name": "QD",
 "month": "2026-10",
-"tickets": 5,
-"profit": 5000,
+"tickets": 4,
+"profit": 0,
 "main": "COCO"
 },
 {
@@ -8628,8 +8631,8 @@ window.CRM_MONTHLY_SEED_TRAD = {
 {
 "name": "WYCJ",
 "month": "2026-10",
-"tickets": 18,
-"profit": 18000,
+"tickets": 14,
+"profit": 11000,
 "main": "COCO"
 },
 {
@@ -8641,13 +8644,6 @@ window.CRM_MONTHLY_SEED_TRAD = {
 },
 {
 "name": "XLBB",
-"month": "2026-10",
-"tickets": 2,
-"profit": 0,
-"main": "PAUL"
-},
-{
-"name": "BN",
 "month": "2026-10",
 "tickets": 1,
 "profit": 0,
@@ -8699,7 +8695,7 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "name": "STLH",
 "month": "2026-10",
 "tickets": 8,
-"profit": 9000,
+"profit": 10000,
 "main": "PAUL"
 },
 {
@@ -8731,13 +8727,6 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "main": "PAUL"
 },
 {
-"name": "SW",
-"month": "2026-10",
-"tickets": 3,
-"profit": 16000,
-"main": "ELAINE"
-},
-{
 "name": "SD",
 "month": "2026-10",
 "tickets": 3,
@@ -8761,7 +8750,7 @@ window.CRM_MONTHLY_SEED_TRAD = {
 {
 "name": "RS",
 "month": "2026-10",
-"tickets": 2,
+"tickets": 3,
 "profit": 0,
 "main": "PAUL"
 },
@@ -8776,27 +8765,20 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "name": "YD",
 "month": "2026-10",
 "tickets": 3,
-"profit": 7000,
+"profit": 6000,
 "main": "ELAINE"
-},
-{
-"name": "SWS",
-"month": "2026-10",
-"tickets": 1,
-"profit": 0,
-"main": "COCO"
 },
 {
 "name": "TY",
 "month": "2026-10",
 "tickets": 3,
-"profit": 6000,
+"profit": 5000,
 "main": "PAUL"
 },
 {
 "name": "JX2",
 "month": "2026-10",
-"tickets": 5,
+"tickets": 4,
 "profit": 0,
 "main": "COCO"
 },
@@ -8804,6 +8786,510 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "name": "GY3",
 "month": "2026-10",
 "tickets": 1,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "BEACON",
+"month": "2026-11",
+"tickets": 5,
+"profit": 6000,
+"main": "ELAINE"
+},
+{
+"name": "JTL",
+"month": "2026-11",
+"tickets": 7,
+"profit": 16000,
+"main": "ELAINE"
+},
+{
+"name": "NUODA",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "Jayce"
+},
+{
+"name": "OLORA",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "PREMIERE",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "PAUL"
+},
+{
+"name": "YMJC",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "COCO"
+},
+{
+"name": "ZD",
+"month": "2026-11",
+"tickets": 2,
+"profit": 7000,
+"main": "COCO"
+},
+{
+"name": "YC",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "XDGJ",
+"month": "2026-11",
+"tickets": 1,
+"profit": 11000,
+"main": "PAUL"
+},
+{
+"name": "CHT",
+"month": "2026-11",
+"tickets": 38,
+"profit": 98000,
+"main": "PAUL"
+},
+{
+"name": "CYD",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "HYH",
+"month": "2026-11",
+"tickets": 2,
+"profit": 5000,
+"main": "COCO"
+},
+{
+"name": "HHC",
+"month": "2026-11",
+"tickets": 3,
+"profit": 0,
+"main": "PAUL"
+},
+{
+"name": "QD",
+"month": "2026-11",
+"tickets": 5,
+"profit": 7000,
+"main": "COCO"
+},
+{
+"name": "JXBY",
+"month": "2026-11",
+"tickets": 1,
+"profit": 14000,
+"main": "COCO"
+},
+{
+"name": "YL",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "COCO"
+},
+{
+"name": "WYCJ",
+"month": "2026-11",
+"tickets": 33,
+"profit": 42000,
+"main": "COCO"
+},
+{
+"name": "AHYD",
+"month": "2026-11",
+"tickets": 2,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "AB",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "PAUL"
+},
+{
+"name": "HYXC",
+"month": "2026-11",
+"tickets": 2,
+"profit": 8000,
+"main": "COCO"
+},
+{
+"name": "XLBB",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "Jayce"
+},
+{
+"name": "ZY",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "JYHC",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "PAUL"
+},
+{
+"name": "BN",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "PAUL"
+},
+{
+"name": "DMX",
+"month": "2026-11",
+"tickets": 3,
+"profit": 6000,
+"main": "COCO"
+},
+{
+"name": "YM",
+"month": "2026-11",
+"tickets": 7,
+"profit": 16000,
+"main": "Jayce"
+},
+{
+"name": "ZR",
+"month": "2026-11",
+"tickets": 15,
+"profit": 31000,
+"main": "COCO"
+},
+{
+"name": "YYYF",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "STLH",
+"month": "2026-11",
+"tickets": 7,
+"profit": 9000,
+"main": "PAUL"
+},
+{
+"name": "TJ",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "YX2",
+"month": "2026-11",
+"tickets": 3,
+"profit": 23000,
+"main": "ELAINE"
+},
+{
+"name": "ATL",
+"month": "2026-11",
+"tickets": 1,
+"profit": 6000,
+"main": "PAUL"
+},
+{
+"name": "SW",
+"month": "2026-11",
+"tickets": 2,
+"profit": 7000,
+"main": "ELAINE"
+},
+{
+"name": "SD",
+"month": "2026-11",
+"tickets": 4,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "HG",
+"month": "2026-11",
+"tickets": 2,
+"profit": 6000,
+"main": "ELAINE"
+},
+{
+"name": "WHD",
+"month": "2026-11",
+"tickets": 24,
+"profit": 21000,
+"main": "PAUL"
+},
+{
+"name": "HLM",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "FANNIE"
+},
+{
+"name": "RS",
+"month": "2026-11",
+"tickets": 3,
+"profit": 0,
+"main": "PAUL"
+},
+{
+"name": "SWS",
+"month": "2026-11",
+"tickets": 2,
+"profit": 0,
+"main": "COCO"
+},
+{
+"name": "TY",
+"month": "2026-11",
+"tickets": 6,
+"profit": 13000,
+"main": "PAUL"
+},
+{
+"name": "JX2",
+"month": "2026-11",
+"tickets": 7,
+"profit": 0,
+"main": "COCO"
+},
+{
+"name": "GY3",
+"month": "2026-11",
+"tickets": 1,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "BEACON",
+"month": "2026-12",
+"tickets": 5,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "JTL",
+"month": "2026-12",
+"tickets": 3,
+"profit": 5000,
+"main": "ELAINE"
+},
+{
+"name": "PREMIERE",
+"month": "2026-12",
+"tickets": 4,
+"profit": 15000,
+"main": "PAUL"
+},
+{
+"name": "YMJC",
+"month": "2026-12",
+"tickets": 1,
+"profit": 0,
+"main": "COCO"
+},
+{
+"name": "ZD",
+"month": "2026-12",
+"tickets": 2,
+"profit": 8000,
+"main": "COCO"
+},
+{
+"name": "CHT",
+"month": "2026-12",
+"tickets": 20,
+"profit": 78000,
+"main": "PAUL"
+},
+{
+"name": "HHC",
+"month": "2026-12",
+"tickets": 1,
+"profit": 0,
+"main": "PAUL"
+},
+{
+"name": "QD",
+"month": "2026-12",
+"tickets": 4,
+"profit": 0,
+"main": "COCO"
+},
+{
+"name": "JXBY",
+"month": "2026-12",
+"tickets": 2,
+"profit": 9000,
+"main": "COCO"
+},
+{
+"name": "WYCJ",
+"month": "2026-12",
+"tickets": 28,
+"profit": 58000,
+"main": "COCO"
+},
+{
+"name": "AB",
+"month": "2026-12",
+"tickets": 3,
+"profit": 0,
+"main": "PAUL"
+},
+{
+"name": "XLBB",
+"month": "2026-12",
+"tickets": 3,
+"profit": 15000,
+"main": "Jayce"
+},
+{
+"name": "ZY",
+"month": "2026-12",
+"tickets": 1,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "DMX",
+"month": "2026-12",
+"tickets": 4,
+"profit": 6000,
+"main": "COCO"
+},
+{
+"name": "YM",
+"month": "2026-12",
+"tickets": 2,
+"profit": 0,
+"main": "Jayce"
+},
+{
+"name": "OLD",
+"month": "2026-12",
+"tickets": 1,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "ZR",
+"month": "2026-12",
+"tickets": 8,
+"profit": 16000,
+"main": "COCO"
+},
+{
+"name": "YYYF",
+"month": "2026-12",
+"tickets": 1,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "STLH",
+"month": "2026-12",
+"tickets": 1,
+"profit": 0,
+"main": "PAUL"
+},
+{
+"name": "YX2",
+"month": "2026-12",
+"tickets": 1,
+"profit": 0,
+"main": "ELAINE"
+},
+{
+"name": "ATL",
+"month": "2026-12",
+"tickets": 1,
+"profit": 6000,
+"main": "PAUL"
+},
+{
+"name": "SW",
+"month": "2026-12",
+"tickets": 2,
+"profit": 5000,
+"main": "ELAINE"
+},
+{
+"name": "HG",
+"month": "2026-12",
+"tickets": 2,
+"profit": 6000,
+"main": "ELAINE"
+},
+{
+"name": "MLD",
+"month": "2026-12",
+"tickets": 1,
+"profit": 0,
+"main": "COCO"
+},
+{
+"name": "YL3",
+"month": "2026-12",
+"tickets": 3,
+"profit": 0,
+"main": "COCO"
+},
+{
+"name": "YH2",
+"month": "2026-12",
+"tickets": 1,
+"profit": 6000,
+"main": "ELAINE"
+},
+{
+"name": "WHD",
+"month": "2026-12",
+"tickets": 4,
+"profit": 0,
+"main": "PAUL"
+},
+{
+"name": "RS",
+"month": "2026-12",
+"tickets": 1,
+"profit": 0,
+"main": "PAUL"
+},
+{
+"name": "JX2",
+"month": "2026-12",
+"tickets": 8,
+"profit": 5000,
+"main": "COCO"
+},
+{
+"name": "LYDQ",
+"month": "2026-12",
+"tickets": 2,
 "profit": 0,
 "main": "ELAINE"
 }
@@ -9899,7 +10385,7 @@ window.CRM_MONTHLY_SEED_TRAD = {
 },
 "XLBB": {
 "importer": "",
-"main": "PAUL",
+"main": "Jayce",
 "sales2": "",
 "assistant": ""
 },
@@ -9921,15 +10407,15 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "sales2": "",
 "assistant": ""
 },
-"SWS": {
-"importer": "",
-"main": "COCO",
-"sales2": "",
-"assistant": ""
-},
 "HLM": {
 "importer": "",
 "main": "FANNIE",
+"sales2": "",
+"assistant": ""
+},
+"JYHC": {
+"importer": "",
+"main": "PAUL",
 "sales2": "",
 "assistant": ""
 },
@@ -9940,6 +10426,18 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "assistant": ""
 },
 "XSLJY": {
+"importer": "",
+"main": "PAUL",
+"sales2": "",
+"assistant": ""
+},
+"XDGJ": {
+"importer": "",
+"main": "PAUL",
+"sales2": "",
+"assistant": ""
+},
+"AB": {
 "importer": "",
 "main": "PAUL",
 "sales2": "",
@@ -9969,6 +10467,24 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "sales2": "",
 "assistant": ""
 },
+"SWS": {
+"importer": "",
+"main": "COCO",
+"sales2": "",
+"assistant": ""
+},
+"JXBY": {
+"importer": "",
+"main": "COCO",
+"sales2": "",
+"assistant": ""
+},
+"ZD": {
+"importer": "",
+"main": "COCO",
+"sales2": "",
+"assistant": ""
+},
 "GASTONLUGA": {
 "importer": "",
 "main": "ELAINE",
@@ -9987,15 +10503,27 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "sales2": "",
 "assistant": ""
 },
-"YT": {
+"TF": {
 "importer": "",
 "main": "ELAINE",
 "sales2": "",
 "assistant": ""
 },
-"TF": {
+"OLORA": {
 "importer": "",
 "main": "ELAINE",
+"sales2": "",
+"assistant": ""
+},
+"AHYD": {
+"importer": "",
+"main": "ELAINE",
+"sales2": "",
+"assistant": ""
+},
+"NUODA": {
+"importer": "",
+"main": "Jayce",
 "sales2": "",
 "assistant": ""
 },
@@ -10018,6 +10546,12 @@ window.CRM_MONTHLY_SEED_TRAD = {
 "assistant": ""
 },
 "MY": {
+"importer": "",
+"main": "ELAINE",
+"sales2": "",
+"assistant": ""
+},
+"LYDQ": {
 "importer": "",
 "main": "ELAINE",
 "sales2": "",

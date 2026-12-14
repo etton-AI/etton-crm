@@ -96,9 +96,11 @@
 
     let healthHtml = '';
     if (health) {
+      const concern = (health.level.key === 'watch' || health.level.key === 'risk') && health.note;
       healthHtml = '<div class="detail-health">'
         + '<div class="dh-score"><span class="dh-num" style="color:' + (LEVEL_COLORS[health.level.key] || '#6b7280') + '">' + health.total + '</span><span class="dh-level">' + health.level.label + '</span></div>'
         + '<div class="dh-parts">' + health.parts.map((p) => '<span>' + p.label + ' <b>' + p.score + '</b></span>').join('') + '</div>'
+        + (concern ? '<div style="font-size:12px;color:' + (LEVEL_COLORS[health.level.key] || '#6b7280') + ';margin-top:6px">' + M.esc(health.note) + '</div>' : '')
         + '</div>';
     }
 

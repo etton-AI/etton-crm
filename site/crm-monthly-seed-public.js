@@ -1,5 +1,5 @@
 window.CRM_MONTHLY_SEED = {
-"generatedAt": "2026-11-02",
+"generatedAt": "2026-12-14",
 "version": 5,
 "line": "ec",
 "months": [
@@ -153,9 +153,23 @@ window.CRM_MONTHLY_SEED = {
 {
 "tickets": 617,
 "boxes": 20121,
-"cbm": 1589.7,
-"profit": 432000,
+"cbm": 1594.38,
+"profit": 506000,
 "month": "2026-10"
+},
+{
+"tickets": 370,
+"boxes": 9761,
+"cbm": 654.27,
+"profit": 314000,
+"month": "2026-11"
+},
+{
+"tickets": 182,
+"boxes": 4472,
+"cbm": 284.75,
+"profit": 0,
+"month": "2026-12"
 }
 ],
 "weeks": [
@@ -1109,7 +1123,7 @@ window.CRM_MONTHLY_SEED = {
 "tickets": 129,
 "boxes": 3867,
 "cbm": 278.22,
-"profit": 70000,
+"profit": 74000,
 "replenish": "×",
 "month": "2026-10"
 },
@@ -1117,8 +1131,8 @@ window.CRM_MONTHLY_SEED = {
 "range": "10.26-10.31",
 "tickets": 110,
 "boxes": 2931,
-"cbm": 256.32,
-"profit": null,
+"cbm": 261.0,
+"profit": 61000,
 "replenish": "√",
 "month": "2026-10"
 },
@@ -1127,12 +1141,954 @@ window.CRM_MONTHLY_SEED = {
 "tickets": 122,
 "boxes": 5452,
 "cbm": 408.0,
-"profit": 118000,
+"profit": 125000,
 "replenish": "√",
 "month": "2026-10"
+},
+{
+"range": "11.1-11.8",
+"tickets": 89,
+"boxes": 2533,
+"cbm": 154.34,
+"profit": 58000,
+"replenish": "√",
+"month": "2026-11"
+},
+{
+"range": "11.16-11.22",
+"tickets": 82,
+"boxes": 1429,
+"cbm": 130.47,
+"profit": 81000,
+"replenish": "√",
+"month": "2026-11"
+},
+{
+"range": "11.23-11.29",
+"tickets": 89,
+"boxes": 3448,
+"cbm": 217.01,
+"profit": 63000,
+"replenish": "×",
+"month": "2026-11"
+},
+{
+"range": "11.3",
+"tickets": 6,
+"boxes": 125,
+"cbm": 9.9,
+"profit": 33000,
+"replenish": "√",
+"month": "2026-11"
+},
+{
+"range": "11.9-11.15",
+"tickets": 104,
+"boxes": 2226,
+"cbm": 142.55,
+"profit": 77000,
+"replenish": "×",
+"month": "2026-11"
+},
+{
+"range": "12.1-12.6",
+"tickets": 96,
+"boxes": 1621,
+"cbm": 126.17,
+"profit": null,
+"replenish": "×",
+"month": "2026-12"
+},
+{
+"range": "12.14-12.20",
+"tickets": null,
+"boxes": null,
+"cbm": null,
+"profit": null,
+"replenish": "",
+"month": "2026-12"
+},
+{
+"range": "12.21-12.27",
+"tickets": null,
+"boxes": null,
+"cbm": null,
+"profit": null,
+"replenish": "",
+"month": "2026-12"
+},
+{
+"range": "12.28-12.31",
+"tickets": null,
+"boxes": null,
+"cbm": null,
+"profit": null,
+"replenish": "",
+"month": "2026-12"
+},
+{
+"range": "12.7-12.13",
+"tickets": 86,
+"boxes": 2851,
+"cbm": 158.59,
+"profit": null,
+"replenish": "×",
+"month": "2026-12"
 }
 ],
 "customers": [
+{
+"name": "TRKJ",
+"cbm": 466.89,
+"profit": 127000,
+"month": "2026-08"
+},
+{
+"name": "LS",
+"cbm": 452.4,
+"profit": 129000,
+"month": "2026-08"
+},
+{
+"name": "YXMY",
+"cbm": 73.43,
+"profit": 14000,
+"month": "2026-08"
+},
+{
+"name": "GDSR",
+"cbm": 59.99,
+"profit": 24000,
+"month": "2026-08"
+},
+{
+"name": "SZY",
+"cbm": 56.36,
+"profit": 9000,
+"month": "2026-08"
+},
+{
+"name": "CYD",
+"cbm": 43.93,
+"profit": 8000,
+"month": "2026-08"
+},
+{
+"name": "YF",
+"cbm": 36.06,
+"profit": 9000,
+"month": "2026-08"
+},
+{
+"name": "CHT",
+"cbm": 28.2,
+"profit": 21000,
+"month": "2026-08"
+},
+{
+"name": "HSYF",
+"cbm": 26.16,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "XS",
+"cbm": 19.62,
+"profit": 9000,
+"month": "2026-08"
+},
+{
+"name": "WINWINZH",
+"cbm": 16.71,
+"profit": 9000,
+"month": "2026-08"
+},
+{
+"name": "ZNBTYS",
+"cbm": 14.05,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "ZMGS",
+"cbm": 12.04,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "YYSM",
+"cbm": 6.75,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "DXYF",
+"cbm": 6.35,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "ZBC",
+"cbm": 3.93,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "HJKJHBN",
+"cbm": 3.24,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "ZHKEJ",
+"cbm": 3.22,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "CZ",
+"cbm": 2.58,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "GZHQY",
+"cbm": 2.12,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "GWKJ",
+"cbm": 1.85,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "YHYY",
+"cbm": 1.29,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "KWCJ",
+"cbm": 1.2,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "BELBEYO",
+"cbm": 0.98,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "TJYY",
+"cbm": 0.96,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "HGTY",
+"cbm": 0.77,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "DY",
+"cbm": 0.56,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "ZHT",
+"cbm": 0.12,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "XJY",
+"cbm": 0.06,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "YT",
+"cbm": 0.01,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "WYDL",
+"cbm": 0.01,
+"profit": 0,
+"month": "2026-08"
+},
+{
+"name": "TRKJ",
+"cbm": 1026.98,
+"profit": 325000,
+"month": "2026-09"
+},
+{
+"name": "LS",
+"cbm": 951.76,
+"profit": 205000,
+"month": "2026-09"
+},
+{
+"name": "YXMY",
+"cbm": 98.97,
+"profit": 26000,
+"month": "2026-09"
+},
+{
+"name": "DXYF",
+"cbm": 78.52,
+"profit": 14000,
+"month": "2026-09"
+},
+{
+"name": "XS",
+"cbm": 37.14,
+"profit": 24000,
+"month": "2026-09"
+},
+{
+"name": "CHT",
+"cbm": 30.27,
+"profit": 29000,
+"month": "2026-09"
+},
+{
+"name": "ZNBTYS",
+"cbm": 19.32,
+"profit": 8000,
+"month": "2026-09"
+},
+{
+"name": "GDSR",
+"cbm": 15.18,
+"profit": 10000,
+"month": "2026-09"
+},
+{
+"name": "YT",
+"cbm": 13.31,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "HSYF",
+"cbm": 12.66,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "ZMGS",
+"cbm": 11.5,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "ZHKEJ",
+"cbm": 5.18,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "AEF",
+"cbm": 4.27,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "SZY",
+"cbm": 4.2,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "CZ",
+"cbm": 2.26,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "KWCJ",
+"cbm": 1.74,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "YF",
+"cbm": 1.35,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "DY",
+"cbm": 1.0,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "ZHT",
+"cbm": 0.68,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "GWKJ",
+"cbm": 0.47,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "WINWINZH",
+"cbm": 0.23,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "CXLMC",
+"cbm": 0.03,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "SUNTOPTSJG",
+"cbm": 0.01,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "ZSQR",
+"cbm": 0.0,
+"profit": 19000,
+"month": "2026-09"
+},
+{
+"name": "ZRJHBBQ",
+"cbm": 0.0,
+"profit": 0,
+"month": "2026-09"
+},
+{
+"name": "TRKJ",
+"cbm": 607.3,
+"profit": 231000,
+"month": "2026-10"
+},
+{
+"name": "LS",
+"cbm": 574.25,
+"profit": 122000,
+"month": "2026-10"
+},
+{
+"name": "YXMY",
+"cbm": 160.65,
+"profit": 43000,
+"month": "2026-10"
+},
+{
+"name": "CYWY",
+"cbm": 40.85,
+"profit": 0,
+"month": "2026-10"
+},
+{
+"name": "CYD",
+"cbm": 37.04,
+"profit": 10000,
+"month": "2026-10"
+},
+{
+"name": "GDSR",
+"cbm": 31.51,
+"profit": 21000,
+"month": "2026-10"
+},
+{
+"name": "SZY",
+"cbm": 29.12,
+"profit": 6000,
+"month": "2026-10"
+},
+{
+"name": "OOCLZS",
+"cbm": 25.25,
+"profit": 0,
+"month": "2026-10"
+},
+{
+"name": "DXYF",
+"cbm": 22.55,
+"profit": 0,
+"month": "2026-10"
+},
+{
+"name": "ZNBTYS",
+"cbm": 16.55,
+"profit": 6000,
+"month": "2026-10"
+},
+{
+"name": "HGTY",
+"cbm": 13.35,
+"profit": 12000,
+"month": "2026-10"
+},
+{
+"name": "XS",
+"cbm": 7.54,
+"profit": 5000,
+"month": "2026-10"
+},
+{
+"name": "ZMGS",
+"cbm": 5.59,
+"profit": 0,
+"month": "2026-10"
+},
+{
+"name": "CHT",
+"cbm": 5.31,
+"profit": 14000,
+"month": "2026-10"
+},
+{
+"name": "YT",
+"cbm": 3.74,
+"profit": 0,
+"month": "2026-10"
+},
+{
+"name": "BELBEYO",
+"cbm": 3.6,
+"profit": 0,
+"month": "2026-10"
+},
+{
+"name": "KWCJ",
+"cbm": 2.58,
+"profit": 0,
+"month": "2026-10"
+},
+{
+"name": "ZHKEJ",
+"cbm": 2.18,
+"profit": 0,
+"month": "2026-10"
+},
+{
+"name": "XJ",
+"cbm": 2.16,
+"profit": 0,
+"month": "2026-10"
+},
+{
+"name": "GWKJ",
+"cbm": 1.83,
+"profit": 0,
+"month": "2026-10"
+},
+{
+"name": "WH",
+"cbm": 0.76,
+"profit": 0,
+"month": "2026-10"
+},
+{
+"name": "ZHT",
+"cbm": 0.69,
+"profit": 0,
+"month": "2026-10"
+},
+{
+"name": "XLBB",
+"cbm": 0.0,
+"profit": 0,
+"month": "2026-10"
+},
+{
+"name": "WINWINZH",
+"cbm": 0.0,
+"profit": 0,
+"month": "2026-10"
+},
+{
+"name": "LS",
+"cbm": 382.51,
+"profit": 68000,
+"month": "2026-11"
+},
+{
+"name": "TRKJ",
+"cbm": 86.78,
+"profit": 97000,
+"month": "2026-11"
+},
+{
+"name": "YXMY",
+"cbm": 28.05,
+"profit": 9000,
+"month": "2026-11"
+},
+{
+"name": "DXYF",
+"cbm": 25.41,
+"profit": 6000,
+"month": "2026-11"
+},
+{
+"name": "YF",
+"cbm": 16.04,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "XS",
+"cbm": 12.67,
+"profit": 21000,
+"month": "2026-11"
+},
+{
+"name": "SZY",
+"cbm": 11.42,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "HSYF",
+"cbm": 11.06,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "YT",
+"cbm": 9.9,
+"profit": 5000,
+"month": "2026-11"
+},
+{
+"name": "ZNBTYS",
+"cbm": 9.27,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "FSSXCD",
+"cbm": 8.92,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "ZMGS",
+"cbm": 8.25,
+"profit": 5000,
+"month": "2026-11"
+},
+{
+"name": "LJJJ",
+"cbm": 7.89,
+"profit": 18000,
+"month": "2026-11"
+},
+{
+"name": "CHT",
+"cbm": 7.74,
+"profit": 20000,
+"month": "2026-11"
+},
+{
+"name": "YHYY",
+"cbm": 6.82,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "BELBEYO",
+"cbm": 5.02,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "XJ",
+"cbm": 4.5,
+"profit": 5000,
+"month": "2026-11"
+},
+{
+"name": "WINWINZH",
+"cbm": 4.09,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "GDSR",
+"cbm": 3.03,
+"profit": 17000,
+"month": "2026-11"
+},
+{
+"name": "ZHKEJ",
+"cbm": 2.74,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "HJKJHBN",
+"cbm": 1.75,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "ZHT",
+"cbm": 1.05,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "KWCJ",
+"cbm": 0.99,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "XLBB",
+"cbm": 0.45,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "GWKJ",
+"cbm": 0.39,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "DY",
+"cbm": 0.21,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "ZBC",
+"cbm": 0.2,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "CZ",
+"cbm": 0.16,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "XJY",
+"cbm": 0.08,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "CXLMC",
+"cbm": 0.03,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "DMJKJ",
+"cbm": 0.0,
+"profit": 0,
+"month": "2026-11"
+},
+{
+"name": "LS",
+"cbm": 382.51,
+"profit": 68000,
+"month": "2026-12"
+},
+{
+"name": "TRKJ",
+"cbm": 86.78,
+"profit": 97000,
+"month": "2026-12"
+},
+{
+"name": "YXMY",
+"cbm": 28.05,
+"profit": 9000,
+"month": "2026-12"
+},
+{
+"name": "DXYF",
+"cbm": 25.41,
+"profit": 6000,
+"month": "2026-12"
+},
+{
+"name": "YF",
+"cbm": 16.04,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "XS",
+"cbm": 12.67,
+"profit": 21000,
+"month": "2026-12"
+},
+{
+"name": "SZY",
+"cbm": 11.42,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "HSYF",
+"cbm": 11.06,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "YT",
+"cbm": 9.9,
+"profit": 5000,
+"month": "2026-12"
+},
+{
+"name": "ZNBTYS",
+"cbm": 9.27,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "FSSXCD",
+"cbm": 8.92,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "ZMGS",
+"cbm": 8.25,
+"profit": 5000,
+"month": "2026-12"
+},
+{
+"name": "LJJJ",
+"cbm": 7.89,
+"profit": 18000,
+"month": "2026-12"
+},
+{
+"name": "CHT",
+"cbm": 7.74,
+"profit": 20000,
+"month": "2026-12"
+},
+{
+"name": "YHYY",
+"cbm": 6.82,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "BELBEYO",
+"cbm": 5.02,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "XJ",
+"cbm": 4.5,
+"profit": 5000,
+"month": "2026-12"
+},
+{
+"name": "WINWINZH",
+"cbm": 4.09,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "GDSR",
+"cbm": 3.03,
+"profit": 17000,
+"month": "2026-12"
+},
+{
+"name": "ZHKEJ",
+"cbm": 2.74,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "HJKJHBN",
+"cbm": 1.75,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "ZHT",
+"cbm": 1.05,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "KWCJ",
+"cbm": 0.99,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "XLBB",
+"cbm": 0.45,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "GWKJ",
+"cbm": 0.39,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "DY",
+"cbm": 0.21,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "ZBC",
+"cbm": 0.2,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "CZ",
+"cbm": 0.16,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "XJY",
+"cbm": 0.08,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "CXLMC",
+"cbm": 0.03,
+"profit": 0,
+"month": "2026-12"
+},
+{
+"name": "DMJKJ",
+"cbm": 0.0,
+"profit": 0,
+"month": "2026-12"
+},
 {
 "name": "TRKJ",
 "cbm": 194.66,
@@ -4300,1001 +5256,1301 @@ window.CRM_MONTHLY_SEED = {
 "cbm": 0.0,
 "profit": 0,
 "month": "2026-07"
-},
-{
-"name": "TRKJ",
-"cbm": 466.89,
-"profit": 127000,
-"month": "2026-08"
-},
-{
-"name": "LS",
-"cbm": 452.4,
-"profit": 129000,
-"month": "2026-08"
-},
-{
-"name": "YXMY",
-"cbm": 73.43,
-"profit": 14000,
-"month": "2026-08"
-},
-{
-"name": "GDSR",
-"cbm": 59.99,
-"profit": 24000,
-"month": "2026-08"
-},
-{
-"name": "SZY",
-"cbm": 56.36,
-"profit": 9000,
-"month": "2026-08"
-},
-{
-"name": "CYD",
-"cbm": 43.93,
-"profit": 8000,
-"month": "2026-08"
-},
-{
-"name": "YF",
-"cbm": 36.06,
-"profit": 9000,
-"month": "2026-08"
-},
-{
-"name": "CHT",
-"cbm": 28.2,
-"profit": 21000,
-"month": "2026-08"
-},
-{
-"name": "HSYF",
-"cbm": 26.16,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "XS",
-"cbm": 19.62,
-"profit": 9000,
-"month": "2026-08"
-},
-{
-"name": "WINWINZH",
-"cbm": 16.71,
-"profit": 9000,
-"month": "2026-08"
-},
-{
-"name": "ZNBTYS",
-"cbm": 14.05,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "ZMGS",
-"cbm": 12.04,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "YYSM",
-"cbm": 6.75,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "DXYF",
-"cbm": 6.35,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "ZBC",
-"cbm": 3.93,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "HJKJHBN",
-"cbm": 3.24,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "ZHKEJ",
-"cbm": 3.22,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "CZ",
-"cbm": 2.58,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "GZHQY",
-"cbm": 2.12,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "GWKJ",
-"cbm": 1.85,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "YHYY",
-"cbm": 1.29,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "KWCJ",
-"cbm": 1.2,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "BELBEYO",
-"cbm": 0.98,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "TJYY",
-"cbm": 0.96,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "HGTY",
-"cbm": 0.77,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "DY",
-"cbm": 0.56,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "ZHT",
-"cbm": 0.12,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "XJY",
-"cbm": 0.06,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "YT",
-"cbm": 0.01,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "WYDL",
-"cbm": 0.01,
-"profit": 0,
-"month": "2026-08"
-},
-{
-"name": "TRKJ",
-"cbm": 1026.98,
-"profit": 325000,
-"month": "2026-09"
-},
-{
-"name": "LS",
-"cbm": 951.76,
-"profit": 205000,
-"month": "2026-09"
-},
-{
-"name": "YXMY",
-"cbm": 98.97,
-"profit": 26000,
-"month": "2026-09"
-},
-{
-"name": "DXYF",
-"cbm": 78.52,
-"profit": 14000,
-"month": "2026-09"
-},
-{
-"name": "XS",
-"cbm": 37.14,
-"profit": 24000,
-"month": "2026-09"
-},
-{
-"name": "CHT",
-"cbm": 30.27,
-"profit": 29000,
-"month": "2026-09"
-},
-{
-"name": "ZNBTYS",
-"cbm": 19.32,
-"profit": 8000,
-"month": "2026-09"
-},
-{
-"name": "GDSR",
-"cbm": 15.18,
-"profit": 10000,
-"month": "2026-09"
-},
-{
-"name": "YT",
-"cbm": 13.31,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "HSYF",
-"cbm": 12.66,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "ZMGS",
-"cbm": 11.5,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "ZHKEJ",
-"cbm": 5.18,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "AEF",
-"cbm": 4.27,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "SZY",
-"cbm": 4.2,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "CZ",
-"cbm": 2.26,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "KWCJ",
-"cbm": 1.74,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "YF",
-"cbm": 1.35,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "DY",
-"cbm": 1.0,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "ZHT",
-"cbm": 0.68,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "GWKJ",
-"cbm": 0.47,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "WINWINZH",
-"cbm": 0.23,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "CXLMC",
-"cbm": 0.03,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "SUNTOPTSJG",
-"cbm": 0.01,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "ZSQR",
-"cbm": 0.0,
-"profit": 19000,
-"month": "2026-09"
-},
-{
-"name": "ZRJHBBQ",
-"cbm": 0.0,
-"profit": 0,
-"month": "2026-09"
-},
-{
-"name": "TRKJ",
-"cbm": 578.24,
-"profit": 221000,
-"month": "2026-10"
-},
-{
-"name": "LS",
-"cbm": 479.85,
-"profit": 94000,
-"month": "2026-10"
-},
-{
-"name": "YXMY",
-"cbm": 88.63,
-"profit": 28000,
-"month": "2026-10"
-},
-{
-"name": "CYD",
-"cbm": 37.04,
-"profit": 10000,
-"month": "2026-10"
-},
-{
-"name": "GDSR",
-"cbm": 30.08,
-"profit": 15000,
-"month": "2026-10"
-},
-{
-"name": "SZY",
-"cbm": 29.12,
-"profit": 6000,
-"month": "2026-10"
-},
-{
-"name": "DXYF",
-"cbm": 22.55,
-"profit": 0,
-"month": "2026-10"
-},
-{
-"name": "CYWY",
-"cbm": 17.98,
-"profit": 0,
-"month": "2026-10"
-},
-{
-"name": "HGTY",
-"cbm": 13.35,
-"profit": 12000,
-"month": "2026-10"
-},
-{
-"name": "ZNBTYS",
-"cbm": 10.51,
-"profit": 0,
-"month": "2026-10"
-},
-{
-"name": "ZMGS",
-"cbm": 5.59,
-"profit": 0,
-"month": "2026-10"
-},
-{
-"name": "XS",
-"cbm": 5.5,
-"profit": 0,
-"month": "2026-10"
-},
-{
-"name": "CHT",
-"cbm": 5.31,
-"profit": 14000,
-"month": "2026-10"
-},
-{
-"name": "BELBEYO",
-"cbm": 3.6,
-"profit": 0,
-"month": "2026-10"
-},
-{
-"name": "GWKJ",
-"cbm": 1.83,
-"profit": 0,
-"month": "2026-10"
-},
-{
-"name": "KWCJ",
-"cbm": 1.8,
-"profit": 0,
-"month": "2026-10"
-},
-{
-"name": "ZHKEJ",
-"cbm": 0.94,
-"profit": 0,
-"month": "2026-10"
-},
-{
-"name": "WH",
-"cbm": 0.76,
-"profit": 0,
-"month": "2026-10"
-},
-{
-"name": "ZHT",
-"cbm": 0.69,
-"profit": 0,
-"month": "2026-10"
-},
-{
-"name": "YT",
-"cbm": 0.01,
-"profit": 0,
-"month": "2026-10"
-},
-{
-"name": "XLBB",
-"cbm": 0.0,
-"profit": 0,
-"month": "2026-10"
-},
-{
-"name": "WINWINZH",
-"cbm": 0.0,
-"profit": 0,
-"month": "2026-10"
 }
 ],
 "suppliers": [
 {
+"name": "SUP-031",
+"cbm": 547.3,
+"tickets": 176,
+"month": "2026-08"
+},
+{
+"name": "SUP-027",
+"cbm": 312.2,
+"tickets": 93,
+"month": "2026-08"
+},
+{
+"name": "SUP-010",
+"cbm": 180.72,
+"tickets": 28,
+"month": "2026-08"
+},
+{
+"name": "SUP-019",
+"cbm": 132.99,
+"tickets": 182,
+"month": "2026-08"
+},
+{
+"name": "SUP-023",
+"cbm": 58.48,
+"tickets": 20,
+"month": "2026-08"
+},
+{
+"name": "SUP-017",
+"cbm": 53.37,
+"tickets": 29,
+"month": "2026-08"
+},
+{
+"name": "SUP-024",
+"cbm": 30.41,
+"tickets": 90,
+"month": "2026-08"
+},
+{
+"name": "SUP-020",
+"cbm": 8.41,
+"tickets": 16,
+"month": "2026-08"
+},
+{
+"name": "SUP-029",
+"cbm": 5.66,
+"tickets": 6,
+"month": "2026-08"
+},
+{
+"name": "SUP-018",
+"cbm": 1.89,
+"tickets": 3,
+"month": "2026-08"
+},
+{
+"name": "SUP-014",
+"cbm": 0.77,
+"tickets": 21,
+"month": "2026-08"
+},
+{
 "name": "SUP-021",
+"cbm": 0.53,
+"tickets": 3,
+"month": "2026-08"
+},
+{
+"name": "SUP-022",
+"cbm": 0.53,
+"tickets": 36,
+"month": "2026-08"
+},
+{
+"name": "SUP-026",
+"cbm": 0.33,
+"tickets": 18,
+"month": "2026-08"
+},
+{
+"name": "SUP-025",
+"cbm": 0.25,
+"tickets": 18,
+"month": "2026-08"
+},
+{
+"name": "SUP-012",
+"cbm": 0.06,
+"tickets": 1,
+"month": "2026-08"
+},
+{
+"name": "SUP-004",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-08"
+},
+{
+"name": "SUP-005",
+"cbm": 0.0,
+"tickets": 1,
+"month": "2026-08"
+},
+{
+"name": "SUP-028",
+"cbm": 0.0,
+"tickets": 20,
+"month": "2026-08"
+},
+{
+"name": "SUP-016",
+"cbm": 0.0,
+"tickets": 1,
+"month": "2026-08"
+},
+{
+"name": "SUP-008",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-08"
+},
+{
+"name": "SUP-006",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-08"
+},
+{
+"name": "SUP-030",
+"cbm": 0.0,
+"tickets": 2,
+"month": "2026-08"
+},
+{
+"name": "SUP-001",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-08"
+},
+{
+"name": "SUP-015",
+"cbm": 0.0,
+"tickets": 20,
+"month": "2026-08"
+},
+{
+"name": "SUP-002",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-08"
+},
+{
+"name": "SUP-031",
+"cbm": 862.38,
+"tickets": 279,
+"month": "2026-09"
+},
+{
+"name": "SUP-023",
+"cbm": 414.59,
+"tickets": 28,
+"month": "2026-09"
+},
+{
+"name": "SUP-027",
+"cbm": 284.8,
+"tickets": 120,
+"month": "2026-09"
+},
+{
+"name": "SUP-017",
+"cbm": 177.2,
+"tickets": 47,
+"month": "2026-09"
+},
+{
+"name": "SUP-019",
+"cbm": 86.51,
+"tickets": 157,
+"month": "2026-09"
+},
+{
+"name": "SUP-010",
+"cbm": 59.93,
+"tickets": 23,
+"month": "2026-09"
+},
+{
+"name": "SUP-024",
+"cbm": 21.39,
+"tickets": 59,
+"month": "2026-09"
+},
+{
+"name": "SUP-020",
+"cbm": 14.13,
+"tickets": 19,
+"month": "2026-09"
+},
+{
+"name": "SUP-029",
+"cbm": 9.65,
+"tickets": 15,
+"month": "2026-09"
+},
+{
+"name": "SUP-021",
+"cbm": 9.05,
+"tickets": 5,
+"month": "2026-09"
+},
+{
+"name": "SUP-015",
+"cbm": 3.62,
+"tickets": 1,
+"month": "2026-09"
+},
+{
+"name": "SUP-026",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-09"
+},
+{
+"name": "SUP-018",
+"cbm": 0.0,
+"tickets": 1,
+"month": "2026-09"
+},
+{
+"name": "SUP-025",
+"cbm": 0.0,
+"tickets": 1,
+"month": "2026-09"
+},
+{
+"name": "SUP-022",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-09"
+},
+{
+"name": "SUP-014",
+"cbm": 0.0,
+"tickets": 2,
+"month": "2026-09"
+},
+{
+"name": "SUP-004",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-09"
+},
+{
+"name": "SUP-005",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-09"
+},
+{
+"name": "SUP-028",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-09"
+},
+{
+"name": "SUP-016",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-09"
+},
+{
+"name": "SUP-008",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-09"
+},
+{
+"name": "SUP-006",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-09"
+},
+{
+"name": "SUP-030",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-09"
+},
+{
+"name": "SUP-001",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-09"
+},
+{
+"name": "SUP-012",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-09"
+},
+{
+"name": "SUP-002",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-09"
+},
+{
+"name": "SUP-031",
+"cbm": 738.49,
+"tickets": 240,
+"month": "2026-10"
+},
+{
+"name": "SUP-027",
+"cbm": 286.87,
+"tickets": 127,
+"month": "2026-10"
+},
+{
+"name": "SUP-024",
+"cbm": 131.36,
+"tickets": 70,
+"month": "2026-10"
+},
+{
+"name": "SUP-019",
+"cbm": 119.96,
+"tickets": 132,
+"month": "2026-10"
+},
+{
+"name": "SUP-023",
+"cbm": 49.8,
+"tickets": 11,
+"month": "2026-10"
+},
+{
+"name": "SUP-010",
+"cbm": 48.14,
+"tickets": 11,
+"month": "2026-10"
+},
+{
+"name": "SUP-029",
+"cbm": 10.04,
+"tickets": 14,
+"month": "2026-10"
+},
+{
+"name": "SUP-017",
+"cbm": 9.7,
+"tickets": 10,
+"month": "2026-10"
+},
+{
+"name": "SUP-020",
+"cbm": 6.25,
+"tickets": 7,
+"month": "2026-10"
+},
+{
+"name": "SUP-021",
+"cbm": 5.06,
+"tickets": 3,
+"month": "2026-10"
+},
+{
+"name": "SUP-018",
+"cbm": 3.58,
+"tickets": 4,
+"month": "2026-10"
+},
+{
+"name": "SUP-025",
+"cbm": 0.76,
+"tickets": 1,
+"month": "2026-10"
+},
+{
+"name": "SUP-026",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-10"
+},
+{
+"name": "SUP-022",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-10"
+},
+{
+"name": "SUP-014",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-10"
+},
+{
+"name": "SUP-004",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-10"
+},
+{
+"name": "SUP-005",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-10"
+},
+{
+"name": "SUP-028",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-10"
+},
+{
+"name": "SUP-016",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-10"
+},
+{
+"name": "SUP-008",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-10"
+},
+{
+"name": "SUP-006",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-10"
+},
+{
+"name": "SUP-030",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-10"
+},
+{
+"name": "SUP-001",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-10"
+},
+{
+"name": "SUP-015",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-10"
+},
+{
+"name": "SUP-012",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-10"
+},
+{
+"name": "SUP-002",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-10"
+},
+{
+"name": "SUP-023",
+"cbm": 163.11,
+"tickets": 60,
+"month": "2026-11"
+},
+{
+"name": "SUP-031",
+"cbm": 155.89,
+"tickets": 118,
+"month": "2026-11"
+},
+{
+"name": "SUP-019",
+"cbm": 65.69,
+"tickets": 104,
+"month": "2026-11"
+},
+{
+"name": "SUP-027",
+"cbm": 64.41,
+"tickets": 33,
+"month": "2026-11"
+},
+{
+"name": "SUP-020",
+"cbm": 20.99,
+"tickets": 18,
+"month": "2026-11"
+},
+{
+"name": "SUP-017",
+"cbm": 13.71,
+"tickets": 16,
+"month": "2026-11"
+},
+{
+"name": "SUP-021",
+"cbm": 9.9,
+"tickets": 1,
+"month": "2026-11"
+},
+{
+"name": "SUP-029",
+"cbm": 6.02,
+"tickets": 5,
+"month": "2026-11"
+},
+{
+"name": "SUP-018",
+"cbm": 3.72,
+"tickets": 9,
+"month": "2026-11"
+},
+{
+"name": "SUP-014",
+"cbm": 0.21,
+"tickets": 1,
+"month": "2026-11"
+},
+{
+"name": "SUP-011",
+"cbm": 0.08,
+"tickets": 1,
+"month": "2026-11"
+},
+{
+"name": "SUP-010",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-11"
+},
+{
+"name": "SUP-026",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-11"
+},
+{
+"name": "SUP-025",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-11"
+},
+{
+"name": "SUP-022",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-11"
+},
+{
+"name": "SUP-004",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-11"
+},
+{
+"name": "SUP-005",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-11"
+},
+{
+"name": "SUP-028",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-11"
+},
+{
+"name": "SUP-016",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-11"
+},
+{
+"name": "SUP-008",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-11"
+},
+{
+"name": "SUP-006",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-11"
+},
+{
+"name": "SUP-024",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-11"
+},
+{
+"name": "SUP-030",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-11"
+},
+{
+"name": "SUP-001",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-11"
+},
+{
+"name": "SUP-015",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-11"
+},
+{
+"name": "SUP-002",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-11"
+},
+{
+"name": "SUP-023",
+"cbm": 79.78,
+"tickets": 26,
+"month": "2026-12"
+},
+{
+"name": "SUP-019",
+"cbm": 66.88,
+"tickets": 44,
+"month": "2026-12"
+},
+{
+"name": "SUP-003",
+"cbm": 9.49,
+"tickets": 2,
+"month": "2026-12"
+},
+{
+"name": "SUP-010",
+"cbm": 6.44,
+"tickets": 4,
+"month": "2026-12"
+},
+{
+"name": "SUP-018",
+"cbm": 2.36,
+"tickets": 3,
+"month": "2026-12"
+},
+{
+"name": "SUP-029",
+"cbm": 1.81,
+"tickets": 1,
+"month": "2026-12"
+},
+{
+"name": "SUP-015",
+"cbm": 0.68,
+"tickets": 1,
+"month": "2026-12"
+},
+{
+"name": "SUP-017",
+"cbm": 0.33,
+"tickets": 1,
+"month": "2026-12"
+},
+{
+"name": "SUP-031",
+"cbm": 0.17,
+"tickets": 1,
+"month": "2026-12"
+},
+{
+"name": "SUP-020",
+"cbm": 0.13,
+"tickets": 3,
+"month": "2026-12"
+},
+{
+"name": "SUP-027",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-021",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-026",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-025",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-022",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-014",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-004",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-005",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-028",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-016",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-008",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-006",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-024",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-030",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-001",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-12"
+},
+{
+"name": "SUP-011",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-002",
+"cbm": 0.0,
+"tickets": 0,
+"month": "2026-12"
+},
+{
+"name": "SUP-023",
 "cbm": 637.97,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-017",
+"name": "SUP-019",
 "cbm": 121.08,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-015",
+"name": "SUP-017",
 "cbm": 45.33,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-027",
+"name": "SUP-029",
 "cbm": 42.5,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-009",
+"name": "SUP-010",
 "cbm": 33.75,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-019",
+"name": "SUP-021",
 "cbm": 27.59,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-030",
+"name": "SUP-032",
 "cbm": 26.55,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-025",
+"name": "SUP-027",
 "cbm": 17.06,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-024",
+"name": "SUP-026",
 "cbm": 9.38,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-014",
+"name": "SUP-016",
 "cbm": 6.59,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-016",
+"name": "SUP-018",
 "cbm": 4.8,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-023",
+"name": "SUP-025",
 "cbm": 3.14,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-020",
+"name": "SUP-022",
 "cbm": 2.71,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-008",
+"name": "SUP-009",
 "cbm": 1.6,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-012",
+"name": "SUP-014",
 "cbm": 1.56,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-018",
+"name": "SUP-020",
 "cbm": 0.36,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-003",
+"name": "SUP-004",
 "cbm": 0.1,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-011",
+"name": "SUP-013",
 "cbm": 0.0,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-026",
+"name": "SUP-028",
 "cbm": 0.0,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-004",
+"name": "SUP-005",
 "cbm": 0.0,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-006",
+"name": "SUP-007",
 "cbm": 0.0,
 "tickets": null,
 "month": "2025-11"
 },
 {
-"name": "SUP-021",
+"name": "SUP-023",
 "cbm": 445.01,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-017",
+"name": "SUP-019",
 "cbm": 207.37,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-025",
+"name": "SUP-027",
 "cbm": 112.88,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-009",
+"name": "SUP-010",
 "cbm": 48.53,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-030",
+"name": "SUP-032",
 "cbm": 45.35,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-018",
+"name": "SUP-020",
 "cbm": 37.6,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-020",
+"name": "SUP-022",
 "cbm": 17.42,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-027",
+"name": "SUP-029",
 "cbm": 13.8,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-019",
+"name": "SUP-021",
 "cbm": 12.08,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-003",
+"name": "SUP-004",
 "cbm": 11.45,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-024",
+"name": "SUP-026",
 "cbm": 9.41,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-016",
+"name": "SUP-018",
 "cbm": 7.69,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-023",
+"name": "SUP-025",
 "cbm": 7.05,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-004",
+"name": "SUP-005",
 "cbm": 5.56,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-012",
+"name": "SUP-014",
 "cbm": 2.0,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-015",
+"name": "SUP-017",
 "cbm": 0.0,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-014",
+"name": "SUP-016",
 "cbm": 0.0,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-008",
+"name": "SUP-009",
 "cbm": 0.0,
 "tickets": null,
 "month": "2025-12"
 },
 {
-"name": "SUP-021",
+"name": "SUP-023",
 "cbm": 751.82,
 "tickets": null,
 "month": "2026-01"
 },
 {
-"name": "SUP-017",
+"name": "SUP-019",
 "cbm": 129.5,
 "tickets": null,
 "month": "2026-01"
 },
 {
-"name": "SUP-025",
+"name": "SUP-027",
 "cbm": 53.34,
 "tickets": null,
 "month": "2026-01"
 },
 {
-"name": "SUP-015",
+"name": "SUP-017",
 "cbm": 31.7,
 "tickets": null,
 "month": "2026-01"
 },
 {
-"name": "SUP-009",
+"name": "SUP-010",
 "cbm": 31.01,
 "tickets": null,
 "month": "2026-01"
 },
 {
-"name": "SUP-030",
+"name": "SUP-032",
 "cbm": 26.27,
 "tickets": null,
 "month": "2026-01"
 },
 {
-"name": "SUP-003",
+"name": "SUP-004",
 "cbm": 23.16,
 "tickets": null,
 "month": "2026-01"
 },
 {
-"name": "SUP-027",
+"name": "SUP-029",
 "cbm": 14.0,
 "tickets": null,
 "month": "2026-01"
 },
 {
-"name": "SUP-020",
+"name": "SUP-022",
 "cbm": 9.91,
 "tickets": null,
 "month": "2026-01"
 },
 {
-"name": "SUP-016",
+"name": "SUP-018",
 "cbm": 6.68,
 "tickets": null,
 "month": "2026-01"
 },
 {
-"name": "SUP-019",
+"name": "SUP-021",
 "cbm": 4.73,
 "tickets": null,
 "month": "2026-01"
 },
 {
-"name": "SUP-018",
+"name": "SUP-020",
 "cbm": 3.71,
 "tickets": null,
 "month": "2026-01"
 },
 {
-"name": "SUP-014",
+"name": "SUP-016",
 "cbm": 1.53,
 "tickets": null,
 "month": "2026-01"
 },
 {
-"name": "SUP-026",
+"name": "SUP-028",
 "cbm": 0.73,
 "tickets": null,
 "month": "2026-01"
 },
 {
-"name": "SUP-024",
+"name": "SUP-026",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-01"
+},
+{
+"name": "SUP-025",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-01"
+},
+{
+"name": "SUP-014",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-01"
+},
+{
+"name": "SUP-005",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-01"
+},
+{
+"name": "SUP-009",
 "cbm": 0.0,
 "tickets": null,
 "month": "2026-01"
 },
 {
 "name": "SUP-023",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-01"
-},
-{
-"name": "SUP-012",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-01"
-},
-{
-"name": "SUP-004",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-01"
-},
-{
-"name": "SUP-008",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-01"
-},
-{
-"name": "SUP-021",
 "cbm": 500.47,
 "tickets": null,
 "month": "2026-02"
 },
 {
-"name": "SUP-017",
+"name": "SUP-019",
 "cbm": 72.12,
 "tickets": null,
 "month": "2026-02"
 },
 {
-"name": "SUP-030",
+"name": "SUP-032",
 "cbm": 35.04,
 "tickets": null,
 "month": "2026-02"
 },
 {
-"name": "SUP-009",
+"name": "SUP-010",
 "cbm": 29.31,
 "tickets": null,
 "month": "2026-02"
 },
 {
-"name": "SUP-003",
+"name": "SUP-004",
 "cbm": 11.17,
 "tickets": null,
 "month": "2026-02"
 },
 {
-"name": "SUP-019",
+"name": "SUP-021",
 "cbm": 11.12,
 "tickets": null,
 "month": "2026-02"
 },
 {
-"name": "SUP-025",
+"name": "SUP-027",
 "cbm": 10.54,
 "tickets": null,
 "month": "2026-02"
 },
 {
-"name": "SUP-016",
+"name": "SUP-018",
 "cbm": 4.78,
 "tickets": null,
 "month": "2026-02"
 },
 {
-"name": "SUP-020",
+"name": "SUP-022",
 "cbm": 3.31,
 "tickets": null,
 "month": "2026-02"
 },
 {
-"name": "SUP-027",
+"name": "SUP-029",
 "cbm": 2.35,
 "tickets": null,
 "month": "2026-02"
 },
 {
-"name": "SUP-012",
+"name": "SUP-014",
 "cbm": 1.2,
 "tickets": null,
 "month": "2026-02"
 },
 {
-"name": "SUP-023",
+"name": "SUP-025",
 "cbm": 1.16,
 "tickets": null,
 "month": "2026-02"
 },
 {
-"name": "SUP-018",
+"name": "SUP-020",
 "cbm": 0.01,
 "tickets": null,
 "month": "2026-02"
 },
 {
-"name": "SUP-021",
+"name": "SUP-023",
 "cbm": 442.76,
 "tickets": null,
 "month": "2026-03"
 },
 {
-"name": "SUP-017",
+"name": "SUP-019",
 "cbm": 64.21,
 "tickets": null,
 "month": "2026-03"
 },
 {
-"name": "SUP-025",
+"name": "SUP-027",
 "cbm": 53.05,
 "tickets": null,
 "month": "2026-03"
 },
 {
-"name": "SUP-003",
+"name": "SUP-004",
 "cbm": 30.02,
 "tickets": null,
 "month": "2026-03"
 },
 {
-"name": "SUP-009",
+"name": "SUP-010",
 "cbm": 26.88,
 "tickets": null,
 "month": "2026-03"
 },
 {
-"name": "SUP-019",
+"name": "SUP-021",
 "cbm": 14.42,
 "tickets": null,
 "month": "2026-03"
 },
 {
-"name": "SUP-030",
+"name": "SUP-032",
 "cbm": 7.93,
 "tickets": null,
 "month": "2026-03"
 },
 {
-"name": "SUP-016",
+"name": "SUP-018",
 "cbm": 4.54,
 "tickets": null,
 "month": "2026-03"
 },
 {
-"name": "SUP-007",
+"name": "SUP-008",
 "cbm": 1.36,
 "tickets": null,
 "month": "2026-03"
 },
 {
-"name": "SUP-027",
+"name": "SUP-029",
 "cbm": 0.79,
 "tickets": null,
 "month": "2026-03"
 },
 {
-"name": "SUP-023",
+"name": "SUP-025",
 "cbm": 0.58,
 "tickets": null,
 "month": "2026-03"
 },
 {
-"name": "SUP-024",
+"name": "SUP-026",
 "cbm": 0.31,
 "tickets": null,
 "month": "2026-03"
 },
 {
-"name": "SUP-018",
+"name": "SUP-020",
 "cbm": 0.2,
 "tickets": null,
 "month": "2026-03"
 },
 {
-"name": "SUP-020",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-03"
-},
-{
-"name": "SUP-012",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-03"
-},
-{
-"name": "SUP-004",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-03"
-},
-{
-"name": "SUP-026",
+"name": "SUP-022",
 "cbm": 0.0,
 "tickets": null,
 "month": "2026-03"
@@ -5306,115 +6562,109 @@ window.CRM_MONTHLY_SEED = {
 "month": "2026-03"
 },
 {
-"name": "SUP-015",
+"name": "SUP-005",
 "cbm": 0.0,
 "tickets": null,
 "month": "2026-03"
 },
 {
-"name": "SUP-021",
+"name": "SUP-028",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-03"
+},
+{
+"name": "SUP-016",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-03"
+},
+{
+"name": "SUP-017",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-03"
+},
+{
+"name": "SUP-023",
 "cbm": 183.13,
 "tickets": null,
 "month": "2026-04"
 },
 {
-"name": "SUP-017",
+"name": "SUP-019",
 "cbm": 106.26,
 "tickets": null,
 "month": "2026-04"
 },
 {
-"name": "SUP-030",
+"name": "SUP-032",
 "cbm": 96.15,
 "tickets": null,
 "month": "2026-04"
 },
 {
-"name": "SUP-025",
+"name": "SUP-027",
 "cbm": 84.13,
 "tickets": null,
 "month": "2026-04"
 },
 {
-"name": "SUP-005",
+"name": "SUP-006",
 "cbm": 43.17,
 "tickets": null,
 "month": "2026-04"
 },
 {
-"name": "SUP-003",
+"name": "SUP-004",
 "cbm": 12.9,
 "tickets": null,
 "month": "2026-04"
 },
 {
-"name": "SUP-019",
+"name": "SUP-021",
 "cbm": 11.19,
 "tickets": null,
 "month": "2026-04"
 },
 {
-"name": "SUP-015",
+"name": "SUP-017",
 "cbm": 10.37,
 "tickets": null,
 "month": "2026-04"
 },
 {
-"name": "SUP-007",
+"name": "SUP-008",
 "cbm": 7.04,
 "tickets": null,
 "month": "2026-04"
 },
 {
-"name": "SUP-009",
+"name": "SUP-010",
 "cbm": 1.21,
 "tickets": null,
 "month": "2026-04"
 },
 {
-"name": "SUP-016",
+"name": "SUP-018",
 "cbm": 0.85,
 "tickets": null,
 "month": "2026-04"
 },
 {
-"name": "SUP-023",
+"name": "SUP-025",
 "cbm": 0.76,
 "tickets": null,
 "month": "2026-04"
 },
 {
-"name": "SUP-018",
+"name": "SUP-020",
 "cbm": 0.41,
 "tickets": null,
 "month": "2026-04"
 },
 {
-"name": "SUP-027",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-04"
-},
-{
-"name": "SUP-024",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-04"
-},
-{
-"name": "SUP-020",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-04"
-},
-{
-"name": "SUP-012",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-04"
-},
-{
-"name": "SUP-004",
+"name": "SUP-029",
 "cbm": 0.0,
 "tickets": null,
 "month": "2026-04"
@@ -5426,121 +6676,121 @@ window.CRM_MONTHLY_SEED = {
 "month": "2026-04"
 },
 {
+"name": "SUP-022",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-04"
+},
+{
 "name": "SUP-014",
 "cbm": 0.0,
 "tickets": null,
 "month": "2026-04"
 },
 {
-"name": "SUP-021",
+"name": "SUP-005",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-04"
+},
+{
+"name": "SUP-028",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-04"
+},
+{
+"name": "SUP-016",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-04"
+},
+{
+"name": "SUP-023",
 "cbm": 471.91,
 "tickets": null,
 "month": "2026-05"
 },
 {
-"name": "SUP-017",
+"name": "SUP-019",
 "cbm": 143.36,
 "tickets": null,
 "month": "2026-05"
 },
 {
-"name": "SUP-025",
+"name": "SUP-027",
 "cbm": 94.57,
 "tickets": null,
 "month": "2026-05"
 },
 {
-"name": "SUP-005",
+"name": "SUP-006",
 "cbm": 47.17,
 "tickets": null,
 "month": "2026-05"
 },
 {
-"name": "SUP-015",
+"name": "SUP-017",
 "cbm": 25.77,
 "tickets": null,
 "month": "2026-05"
 },
 {
-"name": "SUP-019",
+"name": "SUP-021",
 "cbm": 4.99,
 "tickets": null,
 "month": "2026-05"
 },
 {
-"name": "SUP-030",
+"name": "SUP-032",
 "cbm": 3.7,
 "tickets": null,
 "month": "2026-05"
 },
 {
-"name": "SUP-023",
+"name": "SUP-025",
 "cbm": 1.88,
 "tickets": null,
 "month": "2026-05"
 },
 {
-"name": "SUP-007",
+"name": "SUP-008",
 "cbm": 1.72,
 "tickets": null,
 "month": "2026-05"
 },
 {
-"name": "SUP-016",
+"name": "SUP-018",
 "cbm": 1.48,
 "tickets": null,
 "month": "2026-05"
 },
 {
-"name": "SUP-022",
+"name": "SUP-024",
 "cbm": 1.45,
 "tickets": null,
 "month": "2026-05"
 },
 {
-"name": "SUP-020",
+"name": "SUP-022",
 "cbm": 0.6,
 "tickets": null,
 "month": "2026-05"
 },
 {
-"name": "SUP-018",
+"name": "SUP-020",
 "cbm": 0.0,
 "tickets": null,
 "month": "2026-05"
 },
 {
-"name": "SUP-027",
+"name": "SUP-029",
 "cbm": 0.0,
 "tickets": null,
 "month": "2026-05"
 },
 {
-"name": "SUP-009",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-05"
-},
-{
-"name": "SUP-024",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-05"
-},
-{
-"name": "SUP-012",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-05"
-},
-{
-"name": "SUP-003",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-05"
-},
-{
-"name": "SUP-004",
+"name": "SUP-010",
 "cbm": 0.0,
 "tickets": null,
 "month": "2026-05"
@@ -5558,115 +6808,127 @@ window.CRM_MONTHLY_SEED = {
 "month": "2026-05"
 },
 {
-"name": "SUP-021",
+"name": "SUP-004",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-05"
+},
+{
+"name": "SUP-005",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-05"
+},
+{
+"name": "SUP-028",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-05"
+},
+{
+"name": "SUP-016",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-05"
+},
+{
+"name": "SUP-023",
 "cbm": 576.26,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-025",
+"name": "SUP-027",
 "cbm": 94.92,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-017",
+"name": "SUP-019",
 "cbm": 86.66,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-030",
+"name": "SUP-032",
 "cbm": 25.0,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-005",
+"name": "SUP-006",
 "cbm": 22.42,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-023",
+"name": "SUP-025",
 "cbm": 20.58,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-019",
+"name": "SUP-021",
 "cbm": 16.7,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-009",
+"name": "SUP-010",
 "cbm": 10.39,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-015",
+"name": "SUP-017",
 "cbm": 10.04,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-004",
+"name": "SUP-005",
 "cbm": 3.26,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-018",
+"name": "SUP-020",
 "cbm": 2.61,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-016",
+"name": "SUP-018",
 "cbm": 1.91,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-028",
+"name": "SUP-030",
 "cbm": 1.84,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-022",
+"name": "SUP-024",
 "cbm": 1.5,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-012",
+"name": "SUP-014",
 "cbm": 1.03,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-020",
+"name": "SUP-022",
 "cbm": 0.26,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-027",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-06"
-},
-{
-"name": "SUP-024",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-06"
-},
-{
-"name": "SUP-003",
+"name": "SUP-029",
 "cbm": 0.0,
 "tickets": null,
 "month": "2026-06"
@@ -5678,73 +6940,85 @@ window.CRM_MONTHLY_SEED = {
 "month": "2026-06"
 },
 {
-"name": "SUP-014",
+"name": "SUP-004",
 "cbm": 0.0,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-007",
+"name": "SUP-028",
 "cbm": 0.0,
 "tickets": null,
 "month": "2026-06"
 },
 {
-"name": "SUP-021",
+"name": "SUP-016",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-06"
+},
+{
+"name": "SUP-008",
+"cbm": 0.0,
+"tickets": null,
+"month": "2026-06"
+},
+{
+"name": "SUP-023",
 "cbm": 500.4,
 "tickets": 154,
 "month": "2026-07"
 },
 {
-"name": "SUP-017",
+"name": "SUP-019",
 "cbm": 115.1,
 "tickets": 229,
 "month": "2026-07"
 },
 {
-"name": "SUP-025",
+"name": "SUP-027",
 "cbm": 104.26,
 "tickets": 52,
 "month": "2026-07"
 },
 {
-"name": "SUP-009",
+"name": "SUP-010",
 "cbm": 100.83,
 "tickets": 20,
 "month": "2026-07"
 },
 {
-"name": "SUP-015",
+"name": "SUP-017",
 "cbm": 38.99,
 "tickets": 26,
 "month": "2026-07"
 },
 {
-"name": "SUP-030",
+"name": "SUP-032",
 "cbm": 36.05,
 "tickets": 8,
 "month": "2026-07"
 },
 {
-"name": "SUP-005",
+"name": "SUP-006",
 "cbm": 14.46,
 "tickets": 1,
 "month": "2026-07"
 },
 {
-"name": "SUP-019",
+"name": "SUP-021",
 "cbm": 9.94,
 "tickets": 5,
 "month": "2026-07"
 },
 {
-"name": "SUP-013",
+"name": "SUP-015",
 "cbm": 8.47,
 "tickets": 3,
 "month": "2026-07"
 },
 {
-"name": "SUP-022",
+"name": "SUP-024",
 "cbm": 5.66,
 "tickets": 10,
 "month": "2026-07"
@@ -5756,556 +7030,88 @@ window.CRM_MONTHLY_SEED = {
 "month": "2026-07"
 },
 {
-"name": "SUP-023",
+"name": "SUP-025",
 "cbm": 3.1,
 "tickets": 2,
 "month": "2026-07"
 },
 {
-"name": "SUP-016",
+"name": "SUP-018",
 "cbm": 1.96,
 "tickets": 3,
 "month": "2026-07"
 },
 {
-"name": "SUP-027",
+"name": "SUP-029",
 "cbm": 0.08,
 "tickets": 1,
 "month": "2026-07"
 },
 {
-"name": "SUP-020",
+"name": "SUP-022",
 "cbm": 0.01,
 "tickets": 1,
 "month": "2026-07"
 },
 {
-"name": "SUP-018",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-07"
-},
-{
-"name": "SUP-024",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-07"
-},
-{
-"name": "SUP-012",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-07"
-},
-{
-"name": "SUP-003",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-07"
-},
-{
-"name": "SUP-004",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-07"
-},
-{
-"name": "SUP-026",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-07"
-},
-{
-"name": "SUP-014",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-07"
-},
-{
-"name": "SUP-007",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-07"
-},
-{
-"name": "SUP-028",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-07"
-},
-{
-"name": "SUP-002",
-"cbm": 0.0,
-"tickets": 1,
-"month": "2026-07"
-},
-{
-"name": "SUP-029",
-"cbm": 547.3,
-"tickets": 176,
-"month": "2026-08"
-},
-{
-"name": "SUP-025",
-"cbm": 312.2,
-"tickets": 93,
-"month": "2026-08"
-},
-{
-"name": "SUP-009",
-"cbm": 180.72,
-"tickets": 28,
-"month": "2026-08"
-},
-{
-"name": "SUP-017",
-"cbm": 132.99,
-"tickets": 182,
-"month": "2026-08"
-},
-{
-"name": "SUP-021",
-"cbm": 58.48,
-"tickets": 20,
-"month": "2026-08"
-},
-{
-"name": "SUP-015",
-"cbm": 53.37,
-"tickets": 29,
-"month": "2026-08"
-},
-{
-"name": "SUP-022",
-"cbm": 30.41,
-"tickets": 90,
-"month": "2026-08"
-},
-{
-"name": "SUP-018",
-"cbm": 8.41,
-"tickets": 16,
-"month": "2026-08"
-},
-{
-"name": "SUP-027",
-"cbm": 5.66,
-"tickets": 6,
-"month": "2026-08"
-},
-{
-"name": "SUP-016",
-"cbm": 1.89,
-"tickets": 3,
-"month": "2026-08"
-},
-{
-"name": "SUP-012",
-"cbm": 0.77,
-"tickets": 21,
-"month": "2026-08"
-},
-{
-"name": "SUP-019",
-"cbm": 0.53,
-"tickets": 3,
-"month": "2026-08"
-},
-{
 "name": "SUP-020",
-"cbm": 0.53,
-"tickets": 36,
-"month": "2026-08"
-},
-{
-"name": "SUP-024",
-"cbm": 0.33,
-"tickets": 18,
-"month": "2026-08"
-},
-{
-"name": "SUP-023",
-"cbm": 0.25,
-"tickets": 18,
-"month": "2026-08"
-},
-{
-"name": "SUP-010",
-"cbm": 0.06,
-"tickets": 1,
-"month": "2026-08"
-},
-{
-"name": "SUP-003",
 "cbm": 0.0,
 "tickets": 0,
-"month": "2026-08"
-},
-{
-"name": "SUP-004",
-"cbm": 0.0,
-"tickets": 1,
-"month": "2026-08"
+"month": "2026-07"
 },
 {
 "name": "SUP-026",
 "cbm": 0.0,
-"tickets": 20,
-"month": "2026-08"
+"tickets": 0,
+"month": "2026-07"
 },
 {
 "name": "SUP-014",
 "cbm": 0.0,
-"tickets": 1,
-"month": "2026-08"
+"tickets": 0,
+"month": "2026-07"
 },
 {
-"name": "SUP-007",
+"name": "SUP-004",
 "cbm": 0.0,
 "tickets": 0,
-"month": "2026-08"
+"month": "2026-07"
 },
 {
 "name": "SUP-005",
 "cbm": 0.0,
 "tickets": 0,
-"month": "2026-08"
+"month": "2026-07"
 },
 {
 "name": "SUP-028",
 "cbm": 0.0,
-"tickets": 2,
-"month": "2026-08"
-},
-{
-"name": "SUP-001",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-08"
-},
-{
-"name": "SUP-013",
-"cbm": 0.0,
-"tickets": 20,
-"month": "2026-08"
-},
-{
-"name": "SUP-002",
-"cbm": 0.0,
 "tickets": 0,
-"month": "2026-08"
-},
-{
-"name": "SUP-029",
-"cbm": 862.38,
-"tickets": 279,
-"month": "2026-09"
-},
-{
-"name": "SUP-021",
-"cbm": 414.59,
-"tickets": 28,
-"month": "2026-09"
-},
-{
-"name": "SUP-025",
-"cbm": 284.8,
-"tickets": 120,
-"month": "2026-09"
-},
-{
-"name": "SUP-015",
-"cbm": 177.2,
-"tickets": 47,
-"month": "2026-09"
-},
-{
-"name": "SUP-017",
-"cbm": 86.51,
-"tickets": 157,
-"month": "2026-09"
-},
-{
-"name": "SUP-009",
-"cbm": 59.93,
-"tickets": 23,
-"month": "2026-09"
-},
-{
-"name": "SUP-022",
-"cbm": 21.39,
-"tickets": 59,
-"month": "2026-09"
-},
-{
-"name": "SUP-018",
-"cbm": 14.13,
-"tickets": 19,
-"month": "2026-09"
-},
-{
-"name": "SUP-027",
-"cbm": 9.65,
-"tickets": 15,
-"month": "2026-09"
-},
-{
-"name": "SUP-019",
-"cbm": 9.05,
-"tickets": 5,
-"month": "2026-09"
-},
-{
-"name": "SUP-013",
-"cbm": 3.62,
-"tickets": 1,
-"month": "2026-09"
-},
-{
-"name": "SUP-024",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-09"
+"month": "2026-07"
 },
 {
 "name": "SUP-016",
 "cbm": 0.0,
-"tickets": 1,
-"month": "2026-09"
+"tickets": 0,
+"month": "2026-07"
 },
 {
-"name": "SUP-023",
-"cbm": 0.0,
-"tickets": 1,
-"month": "2026-09"
-},
-{
-"name": "SUP-020",
+"name": "SUP-008",
 "cbm": 0.0,
 "tickets": 0,
-"month": "2026-09"
+"month": "2026-07"
 },
 {
-"name": "SUP-012",
-"cbm": 0.0,
-"tickets": 2,
-"month": "2026-09"
-},
-{
-"name": "SUP-003",
+"name": "SUP-030",
 "cbm": 0.0,
 "tickets": 0,
-"month": "2026-09"
-},
-{
-"name": "SUP-004",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-09"
-},
-{
-"name": "SUP-026",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-09"
-},
-{
-"name": "SUP-014",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-09"
-},
-{
-"name": "SUP-007",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-09"
-},
-{
-"name": "SUP-005",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-09"
-},
-{
-"name": "SUP-028",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-09"
-},
-{
-"name": "SUP-001",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-09"
-},
-{
-"name": "SUP-010",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-09"
+"month": "2026-07"
 },
 {
 "name": "SUP-002",
 "cbm": 0.0,
-"tickets": 0,
-"month": "2026-09"
-},
-{
-"name": "SUP-029",
-"cbm": 738.49,
-"tickets": 240,
-"month": "2026-10"
-},
-{
-"name": "SUP-025",
-"cbm": 286.87,
-"tickets": 127,
-"month": "2026-10"
-},
-{
-"name": "SUP-022",
-"cbm": 131.36,
-"tickets": 70,
-"month": "2026-10"
-},
-{
-"name": "SUP-017",
-"cbm": 119.96,
-"tickets": 132,
-"month": "2026-10"
-},
-{
-"name": "SUP-021",
-"cbm": 49.8,
-"tickets": 11,
-"month": "2026-10"
-},
-{
-"name": "SUP-009",
-"cbm": 48.14,
-"tickets": 11,
-"month": "2026-10"
-},
-{
-"name": "SUP-027",
-"cbm": 10.04,
-"tickets": 14,
-"month": "2026-10"
-},
-{
-"name": "SUP-015",
-"cbm": 9.7,
-"tickets": 10,
-"month": "2026-10"
-},
-{
-"name": "SUP-018",
-"cbm": 6.25,
-"tickets": 7,
-"month": "2026-10"
-},
-{
-"name": "SUP-019",
-"cbm": 5.06,
-"tickets": 3,
-"month": "2026-10"
-},
-{
-"name": "SUP-016",
-"cbm": 3.58,
-"tickets": 4,
-"month": "2026-10"
-},
-{
-"name": "SUP-023",
-"cbm": 0.76,
 "tickets": 1,
-"month": "2026-10"
-},
-{
-"name": "SUP-024",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-10"
-},
-{
-"name": "SUP-020",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-10"
-},
-{
-"name": "SUP-012",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-10"
-},
-{
-"name": "SUP-003",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-10"
-},
-{
-"name": "SUP-004",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-10"
-},
-{
-"name": "SUP-026",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-10"
-},
-{
-"name": "SUP-014",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-10"
-},
-{
-"name": "SUP-007",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-10"
-},
-{
-"name": "SUP-005",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-10"
-},
-{
-"name": "SUP-028",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-10"
-},
-{
-"name": "SUP-001",
-"cbm": 0.0,
-"tickets": null,
-"month": "2026-10"
-},
-{
-"name": "SUP-013",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-10"
-},
-{
-"name": "SUP-010",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-10"
-},
-{
-"name": "SUP-002",
-"cbm": 0.0,
-"tickets": 0,
-"month": "2026-10"
+"month": "2026-07"
 }
 ],
 "profitCompare": [
@@ -6332,32 +7138,37 @@ window.CRM_MONTHLY_SEED = {
 {
 "month_num": 5,
 "p2025": 289000,
-"p2026": 185000
+"p2026": 188000
 },
 {
 "month_num": 6,
 "p2025": 166000,
-"p2026": 168000
+"p2026": 167000
 },
 {
 "month_num": 7,
 "p2025": 307000,
-"p2026": 229000
+"p2026": 215000
 },
 {
 "month_num": 8,
 "p2025": 379000,
-"p2026": 396000
+"p2026": 400000
 },
 {
 "month_num": 9,
 "p2025": 422000,
-"p2026": 721000
+"p2026": 711000
 },
 {
 "month_num": 10,
-"p2025": null,
-"p2026": null
+"p2025": 441000,
+"p2026": 530000
+},
+{
+"month_num": 11,
+"p2025": 453000,
+"p2026": 311000
 }
 ],
 "roles": {

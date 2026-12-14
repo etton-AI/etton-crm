@@ -16,8 +16,12 @@
 
   M.healthBadge = function (h) {
     if (!h) return '<span class="muted">—</span>';
-    const tip = h.parts.map((p) => p.label + ' ' + p.score).join(' · ');
-    return '<span class="badge ' + h.level.key + '" title="' + tip + '">' + h.total + ' ' + h.level.label + '</span>';
+    const tip = h.parts.map((p) => p.label + ' ' + p.score).join(' · ') + (h.note ? '｜' + h.note : '');
+    const isConcern = h.level.key === 'watch' || h.level.key === 'risk';
+    const noteHtml = isConcern && h.note
+      ? '<div style="font-size:11px;color:' + (h.level.key === 'risk' ? '#dc2626' : '#F07800') + ';margin-top:2px">' + M.esc(h.note) + '</div>'
+      : '';
+    return '<div style="line-height:1.3"><span class="badge ' + h.level.key + '" title="' + tip + '">' + h.total + ' ' + h.level.label + '</span>' + noteHtml + '</div>';
   };
 
   M.followStatus = function (name) {
@@ -82,8 +86,19 @@
       }
 
       const total = Math.round((activeRatio * w.activity + trendRatio * w.trend + contribRatio * w.contribution) * 10) / 10;
+
+      // 关注/危险的原因备注（用于解释为何判定为关注/危险）
+      const reasons = [];
+      if (!st) reasons.push('无出货记录');
+      else if (gap >= 3) reasons.push('已 ' + gap + ' 个月未出货');
+      else if (gap === 2) reasons.push('近 2 个月未出货');
+      else if (gap === 1) reasons.push('上月未出货');
+      if (h1 > 0 && h2 <= h1 * 0.7) reasons.push('近半年出货下滑 ' + Math.round((1 - h2 / h1) * 100) + '%');
+      if ((h1 + h2) > 0 && contribRatio < 0.2) reasons.push('出货量偏低');
+      const note = reasons.join('；');
+
       map.set(name, {
-        total, level: M.healthLevel(total),
+        total, level: M.healthLevel(total), note,
         parts: [
           { key: 'active', label: '活跃度', score: Math.round(activeRatio * w.activity) },
           { key: 'trend', label: '趋势', score: Math.round(trendRatio * w.trend) },

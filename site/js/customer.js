@@ -61,10 +61,13 @@
 
     // 健康度分 + 等级
     if (health) {
+      const concern = (health.level.key === 'watch' || health.level.key === 'risk') && health.note;
       html += '<div class="info-item"><div class="info-label">健康度</div>'
         + '<div class="info-value"><span class="info-num" style="color:' + (LEVEL_COLORS[health.level.key] || '#6b7280') + '">' + health.total + '</span>'
         + '<span class="badge ' + health.level.key + '">' + health.level.label + '</span></div>'
-        + '<div class="info-sub">' + health.parts.map(function (p) { return p.label + ' ' + p.score; }).join(' · ') + '</div></div>';
+        + '<div class="info-sub">' + health.parts.map(function (p) { return p.label + ' ' + p.score; }).join(' · ') + '</div>'
+        + (concern ? '<div class="info-sub" style="color:' + (LEVEL_COLORS[health.level.key] || '#6b7280') + '">' + M.esc(health.note) + '</div>' : '')
+        + '</div>';
     } else {
       html += '<div class="info-item"><div class="info-label">健康度</div><div class="info-value"><span class="muted">—</span></div></div>';
     }

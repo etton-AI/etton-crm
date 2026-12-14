@@ -13,24 +13,6 @@
       + '<span style="width:46px;text-align:right">' + pct.toFixed(1) + '%</span></div></td>';
   };
 
-  /** 距今天数（dateStr 为 YYYY-MM-DD），无法解析返回 null */
-  function daysSince(dateStr) {
-    if (!dateStr) return null;
-    const d = new Date(dateStr + 'T00:00:00');
-    if (isNaN(d)) return null;
-    const now = new Date();
-    now.setHours(0, 0, 0, 0);
-    return Math.round((now.getTime() - d.getTime()) / 86400000);
-  }
-
-  /** 「最后跟进」<td>：读 localStorage['crm-monthly-activities-'+LINE+'-'+encodeURIComponent(name)]，取 date 最大一条 */
-  function lastActivityTd(name) {
-    const last = M.latestActivityDate(name);
-    if (!last) return '<td class="muted">从未跟进</td>';
-    const d = daysSince(last);
-    return '<td' + (d != null && d > 30 ? ' class="text-warn" title="已 ' + d + ' 天未跟进"' : '') + '>' + last + '</td>';
-  }
-
   /** 客户排行（from/to 为起止月，''=不限；roleKey/person 非空则只留该角色=该人名的客户，角色按生效月取数）。
    *  排序按业务线：电商=CBM，传统=利润。 */
   M.customerRank = function (from, to, roleKey, person, effectiveMonth) {
@@ -89,7 +71,7 @@
     const show = (M.S.custExpand || rows.length <= 50) ? rows : rows.slice(0, 50);
 
     html += '<div class="panel" style="padding:0"><table>'
-      + '<thead><tr><th>#</th><th>客户</th><th class="num">' + volLabel + '</th><th class="num">利润</th><th class="num" style="min-width:150px">占比</th><th>健康分</th><th>最近出货</th><th>跟进</th><th>最后跟进</th><th title="按所选结束月生效角色取数">销售2</th><th title="按所选结束月生效角色取数">项目助理</th></tr></thead><tbody>';
+      + '<thead><tr><th>#</th><th>客户</th><th class="num">' + volLabel + '</th><th class="num">利润</th><th class="num" style="min-width:150px">占比</th><th>健康分</th><th>最近出货</th><th>跟进</th><th title="按所选结束月生效角色取数">销售2</th><th title="按所选结束月生效角色取数">项目助理</th></tr></thead><tbody>';
     html += show.map((r, i) => {
       const pct = total > 0 ? (r.vol / total) * 100 : 0;
       const st = M.followStatus(r.name);
@@ -98,7 +80,6 @@
         + '<td class="num">' + M.fmtMoney(r.profit) + '</td>' + M.barCell(pct, '#0090D8')
         + '<td>' + M.healthBadge(M.healthScores.get(r.name)) + '</td>'
         + '<td>' + (st ? M.esc(st.last) : '—') + '</td><td>' + M.followBadge(st) + '</td>'
-        + lastActivityTd(r.name)
         + '<td>' + M.esc(M.roleAt(r.name, 'sales2', effectiveMonth) || '—') + '</td><td>' + M.esc(M.roleAt(r.name, 'assistant', effectiveMonth) || '—') + '</td></tr>';
     }).join('');
     html += '</tbody></table></div>';
