@@ -104,6 +104,44 @@ function handleLogin(req, res) {
   }).catch(() => sendHtml(res, 400, auth.loginPageHtml('请求解析失败', '/')));
 }
 
+function readForm(req) {
+  return readBody(req).then((buf) => new URLSearchParams(buf.toString('utf8')));
+}
+
+function handleChangePassword(req, res, user) {
+  readForm(req).then((body) => {
+    const r = auth.changePassword(user, body.get('currentPassword') || '', body.get('newPassword') || '');
+    sendJson(res, r.ok ? 200 : 400, r);
+  }).catch(() => sendJson(res, 400, { ok: false, error: '请求解析失败' }));
+}
+
+function requireAdmin(res, user) {
+  if (auth.isAdmin(user)) return true;
+  sendJson(res, 403, { ok: false, error: '仅管理员可操作' });
+  return false;
+}
+
+function handleListUsers(res, user) {
+  if (!requireAdmin(res, user)) return;
+  sendJson(res, 200, { ok: true, users: auth.listUsers() });
+}
+
+function handleAddUser(req, res, user) {
+  if (!requireAdmin(res, user)) return;
+  readForm(req).then((body) => {
+    const r = auth.addUser(body.get('username'), body.get('password'), !!body.get('admin'));
+    sendJson(res, r.ok ? 200 : 400, r);
+  }).catch(() => sendJson(res, 400, { ok: false, error: '请求解析失败' }));
+}
+
+function handleRemoveUser(req, res, user) {
+  if (!requireAdmin(res, user)) return;
+  readForm(req).then((body) => {
+    const r = auth.removeUser(body.get('username'));
+    sendJson(res, r.ok ? 200 : 400, r);
+  }).catch(() => sendJson(res, 400, { ok: false, error: '请求解析失败' }));
+}
+
 const server = http.createServer((req, res) => {
   const qIdx = req.url.indexOf('?');
   const urlPath = qIdx >= 0 ? req.url.slice(0, qIdx) : req.url;
@@ -132,10 +170,22 @@ const server = http.createServer((req, res) => {
   // 已登录
   if (req.method === 'GET' && urlPath === '/api/me.js') {
     res.writeHead(200, { 'Content-Type': 'text/javascript; charset=utf-8' });
-    return res.end(auth.meJs(user));
+    return res.end(auth.meJs(user, auth.isAdmin(user)));
   }
   if (req.method === 'GET' && urlPath === '/api/me') {
-    return sendJson(res, 200, { user });
+    return sendJson(res, 200, { user, admin: auth.isAdmin(user) });
+  }
+  if (req.method === 'POST' && urlPath === '/api/change-password') {
+    return handleChangePassword(req, res, user);
+  }
+  if (req.method === 'GET' && urlPath === '/api/users') {
+    return handleListUsers(res, user);
+  }
+  if (req.method === 'POST' && urlPath === '/api/users') {
+    return handleAddUser(req, res, user);
+  }
+  if (req.method === 'POST' && urlPath === '/api/users/remove') {
+    return handleRemoveUser(req, res, user);
   }
   // 根路径 302 → 公网版首页（保证浏览器 URL 落在 /monthly-public.html，M.isPublic() 按文件名识别）
   if (req.method === 'GET' && urlPath === '/') {

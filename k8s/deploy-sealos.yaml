@@ -20,15 +20,25 @@ spec:
     spec:
       imagePullSecrets:
         - name: ghcr-pull
+      volumes:
+        - name: crm-data
+          persistentVolumeClaim:
+            claimName: crm-data
       containers:
         - name: etton-crm
           image: ghcr.io/etton-ai/etton-crm:latest
           imagePullPolicy: Always
+          env:
+            - name: CRM_USERS_FILE
+              value: /data/auth-users.json
           envFrom:
             - secretRef:
                 name: crm-auth
           ports:
             - containerPort: 80
+          volumeMounts:
+            - name: crm-data
+              mountPath: /data
           resources:
             requests:
               cpu: 10m
@@ -36,6 +46,18 @@ spec:
             limits:
               cpu: 200m
               memory: 128Mi
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: crm-data
+  namespace: ns-22nz9gjz
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi
 ---
 apiVersion: v1
 kind: Service
