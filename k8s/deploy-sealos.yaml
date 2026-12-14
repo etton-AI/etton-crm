@@ -24,6 +24,9 @@ spec:
         - name: etton-crm
           image: ghcr.io/etton-ai/etton-crm:latest
           imagePullPolicy: Always
+          envFrom:
+            - secretRef:
+                name: crm-auth
           ports:
             - containerPort: 80
           resources:

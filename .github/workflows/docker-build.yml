@@ -5,7 +5,8 @@ on:
     branches: [main]
     paths:
       - 'site/**'
-      - 'nginx.conf'
+      - 'server.js'
+      - 'auth.js'
       - 'Dockerfile'
       - '.github/workflows/docker-build.yml'
 

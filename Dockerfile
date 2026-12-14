@@ -1,9 +1,10 @@
-FROM nginx:1.27-alpine
+FROM node:20-alpine
 
-# nginx 配置：根路径 302 → /monthly-public.html，保证 M.isPublic() 按文件名识别
-COPY nginx.conf /etc/nginx/conf.d/default.conf
+WORKDIR /app
 
-# 仅静态站点（脱敏公网版），不含内网真实数据
-COPY site/ /usr/share/nginx/html/
+# 服务端：登录认证 + 静态托管（仅脱敏公网版，不含内网真实数据）
+COPY server.js auth.js ./
+COPY site/ ./site/
 
 EXPOSE 80
+CMD ["node", "server.js"]
